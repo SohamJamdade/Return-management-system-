@@ -4,7 +4,7 @@ A returns desk for a small online store. Agents raise return requests against an
 
 - **Live app:** `<ADD DEPLOYED URL HERE>`
 - **Repository:** https://github.com/SohamJamdade/Return-management-system-
-- **Time spent:** roughly `<N>` hours
+- **Time spent:** roughly `4-5` hours
 
 > Built as a 24-hour take-home. The business rules are enforced on the server (and, where possible, in PostgreSQL itself), not just hidden in the UI.
 
