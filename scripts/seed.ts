@@ -17,7 +17,7 @@ const CUSTOMERS = [
   ["Kavya Reddy", "kavya.reddy@example.com", "+91-98201-11010"],
 ];
 
-const CATALOG = [
+const CATALOG: [string, string, number][] = [
   ["SKU-ERGO-01", "ErgoSeat Pro Cushion", 2499.0],
   ["SKU-ARCH-02", "Dual-Arch Orthotic Insoles", 1199.0],
   ["SKU-NECK-03", "CloudRest Neck Pillow", 1699.0],
